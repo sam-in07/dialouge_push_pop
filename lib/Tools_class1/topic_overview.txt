@@ -1,0 +1,70 @@
+| Concept / Topic        | Description                                                    |
+| ---------------------- | -------------------------------------------------------------- |
+| **SnackBar**           | Temporary message with optional action                         |
+| **AlertDialog**        | Confirmation popup with title, content, and actions            |
+| **SimpleDialog**       | Dialog with a list of selectable options                       |
+| **Bottom Sheet**       | Modal sheet from bottom (can be full-screen or partial height) |
+| **Dialog Handling**    | Using `Navigator.pop` and `showDialog`                         |
+| **ScaffoldMessenger**  | Way to display SnackBars in Flutter                            |
+| **StatelessWidget**    | Class structure used in your widget                            |
+| **Material Design UI** | Core Flutter widgets following Material design guidelines      |
+
+
+In details :
+
+
+Topics Covered in Your Code
+🟡 Snackbar
+
+Function: ShowSnackBar(context)
+
+Topic: ScaffoldMessenger, SnackBar, SnackBarAction
+
+Purpose: Show a small message bar at the bottom of the screen with optional action (like "Close").
+
+🔴 Alert Dialog
+
+Function: ShowAlertDialog(context)
+
+Topic: AlertDialog, showDialog
+
+Purpose: Display an alert with a title, message, and actions (e.g., "Cancel", "OK").
+
+🔵 Simple Dialog
+
+Function: ShowSimpleDialog(context)
+
+Topic: SimpleDialog, SimpleDialogOption
+
+Purpose: Show a dialog with multiple selectable options.
+
+🟢 Bottom Sheet
+
+Function: ShowBottomSheet(context)
+
+Topic: showModalBottomSheet
+
+Purpose: Display a modal sheet that pops up from the bottom (commonly used for actions or menus).
+
+⚪ Navigation & Dialog Management
+
+Used in: All dialog/snackbar functions
+
+Topics:
+
+Navigator.pop(context) to close dialogs
+
+ScaffoldMessenger.of(context) to show/hide snackbars
+
+🟣 Material Design Widgets
+
+Widgets used:
+
+ElevatedButton
+
+Scaffold
+
+AppBar
+
+Column, SizedBox, TextButton
+
